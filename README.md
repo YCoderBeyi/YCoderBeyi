@@ -1,6 +1,6 @@
 # YCoderBeyi / Yaşar DEREBAŞI
 
-Merhaba! Ben **Yaşar DEREBAŞI**, bağımsız bir yazılım geliştiricisiyim. Android ve web uygulamaları ile iş süreçleri otomasyonu üzerine çalışıyorum. Mobil uygulamalar, oyun prototipleri, ERP entegrasyonları ve yapay zeka destekli araçlar geliştiriyorum.
+Merhaba! Ben **Yaşar DEREBAŞI**, bağımsız bir yazılım geliştiricisiyim. Android ve web uygulamaları ile iş süreçleri otomasyonu üzerine çalışıyorum. ERP entegrasyonları, mobil uygulamalar, oyun prototipleri ve yapay zeka destekli araçlar geliştiriyorum.
 
 ## Ne üzerinde çalışıyorum?
 - Google Play için Android uygulamaları ve oyun prototipleri
