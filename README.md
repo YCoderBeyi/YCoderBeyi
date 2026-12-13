@@ -20,17 +20,23 @@
 Bilgi teknolojileri yönetimi, full-stack yazılım geliştirme
 ve uçtan uca dijital dönüşüm alanlarında çalışıyorum.
 
+Kendimi sürekli öğrenerek, araştırarak, deneyerek
+ve gerçek sorunlara çözümler geliştirerek yetiştirdim.
+
 İş ihtiyaçlarının analizinden yazılım mimarisine,
 uygulama geliştirmeden sistem entegrasyonlarına,
 üretim süreçlerinin dijitalleşmesinden altyapı
-yönetimine kadar bütüncül teknoloji çözümleri geliştiriyorum.
+yönetimine kadar bütüncül teknoloji çözümleri
+geliştiriyorum.
 
-Amacım yalnızca yazılım geliştirmek değil;
-insanların, süreçlerin, sistemlerin ve verilerin
-daha verimli, güvenli ve sürdürülebilir biçimde
-birlikte çalışmasını sağlamak.
+Teknolojiyi yalnızca bir araç olarak değil,
+gerçek sorunları çözmenin ve sürdürülebilir
+değer üretmenin bir yolu olarak görüyorum.
 
-## Uzmanlık Alanlarım
+Bilgimi ve uygulamalı deneyimimi sürekli
+geliştirmeye devam ediyorum.
+
+## Uzmanlık ve Çalışma Alanlarım
 
 | Alan | Odak |
 | --- | --- |
@@ -39,38 +45,42 @@ birlikte çalışmasını sağlamak.
 | Kurumsal Sistemler | ERP, yazılım mimarisi ve entegrasyon |
 | Endüstri 4.0 ve IIoT | Üretimin dijitalleşmesi ve makine entegrasyonları |
 | Yapay Zekâ ve Otomasyon | Akıllı sistemler ve iş akışları |
-| Veri Mühendisliği | Veri yönetimi, analitik ve raporlama |
-| IT ve DevOps | Altyapı, CI/CD ve sistem izleme |
-| Bilgi Güvenliği | Güvenli, güvenilir ve sürdürülebilir sistemler |
+| Veri Yönetimi ve Analitik | Veri işleme, analiz ve raporlama |
+| IT Yönetimi ve DevOps | Altyapı, CI/CD ve sistem izleme |
+| Bilgi Güvenliği | Güvenli ve güvenilir sistemler |
 
-## Uçtan Uca Mühendislik Yaklaşımım
+## Uçtan Uca Çözüm Geliştirme Yaklaşımım
 
-**Analiz → Tasarım → Geliştirme → Entegrasyon → Doğrulama → Yayına Alma → İyileştirme**
+**Araştırma → Analiz → Tasarım → Geliştirme → Entegrasyon → Test → Yayına Alma → İyileştirme**
 
-İş ihtiyaçları ile mühendisliği bir araya getirirken
-somut faydaya, güvenliğe, güvenilirliğe ve
-sürdürülebilirliğe odaklanıyorum.
+Önce problemi anlamaya, ardından doğru teknolojiyi
+belirlemeye ve uygulanabilir çözümler geliştirmeye
+önem veriyorum.
 
-## Mühendislik İlkelerim
+## Teknoloji ve Geliştirme İlkelerim
 
-- Teknolojiden önce iş değeri
-- Tasarımdan itibaren güvenlik ve gizlilik
+- Sürekli öğrenme ve kendini geliştirme
+- Teknolojiden önce gerçek iş ihtiyaçları
+- Araştırma ve eleştirel düşünme
+- Kanıta ve ölçüme dayalı kararlar
+- Güvenlik ve gizlilik
 - Veri bütünlüğü ve sistem güvenilirliği
 - Gereksiz karmaşıklık yerine sadelik
-- Kanıta dayalı mühendislik
 - Ölçeklenebilir ve sürdürülebilir mimari
-- Test ve sürekli iyileştirme
-- Sorumlu yapay zekâ ve akıllı otomasyon
+- Test, doğrulama ve sürekli iyileştirme
+- Sorumlu yapay zekâ kullanımı
+- Minimum kaynakla maksimum fayda
 
 ## İlgi Alanlarım
 
-- Yazılım mimarisi
-- Kurumsal yazılım mühendisliği
+- Yazılım mimarisi ve sistem tasarımı
+- Kurumsal yazılım geliştirme
+- Uçtan uca dijital dönüşüm
 - Endüstriyel dijitalleşme
 - Yapay zekâ ve büyük dil modelleri
 - Çok ajanlı yapay zekâ sistemleri
-- İş süreçleri otomasyonu
-- Veri mühendisliği
+- Akıllı otomasyon
+- Veri yönetimi ve analitik
 - Siber güvenlik
 - DevOps ve sistem altyapısı
 - Ölçeklenebilir dijital ürünler
@@ -91,63 +101,69 @@ sürdürülebilirliğe odaklanıyorum.
 
 ## About Me
 
-I work at the intersection of software engineering,
-IT management and end-to-end digital transformation.
+I am a self-taught technology professional working
+across IT management, full-stack software development
+and end-to-end digital transformation.
 
-My focus is on understanding real business needs,
-designing sustainable solutions and connecting
-applications, business processes, data and
-operational systems.
+I have developed my skills through continuous learning,
+research, experimentation and solving real-world problems.
 
-I work across the entire software lifecycle,
-from discovery and architecture to implementation,
-integration, deployment and continuous improvement.
+I develop comprehensive technology solutions,
+from business process analysis and software architecture
+to application development, system integration,
+industrial digitalization and infrastructure management.
 
-My goal is not just to build software, but to enable
-people, processes, systems and data to work together
-more efficiently, securely and sustainably.
+I see technology not merely as a tool, but as a way
+to solve real problems and create sustainable value.
 
-## Areas of Expertise
+I continue to expand my knowledge and practical
+experience through hands-on development.
+
+## Areas of Expertise and Practice
 
 | Domain | Focus |
 | --- | --- |
-| Full-Stack Engineering | Web, mobile, APIs and databases |
+| Full-Stack Development | Web, mobile, APIs and databases |
 | End-to-End Digital Transformation | Business processes and digital workflows |
 | Enterprise Systems | ERP, architecture and integration |
 | Industry 4.0 & IIoT | Manufacturing digitalization and machine connectivity |
 | AI & Automation | Intelligent systems and workflows |
-| Data Engineering | Data management, analytics and reporting |
-| IT & DevOps | Infrastructure, CI/CD and system monitoring |
-| Information Security | Secure, reliable and sustainable systems |
+| Data Management & Analytics | Data processing, analytics and reporting |
+| IT Management & DevOps | Infrastructure, CI/CD and system monitoring |
+| Information Security | Secure and reliable systems |
 
-## End-to-End Engineering Approach
+## End-to-End Solution Development
 
-**Discover → Design → Develop → Integrate → Validate → Deploy → Improve**
+**Research → Analyze → Design → Develop → Integrate → Test → Deploy → Improve**
 
-I bring business requirements and engineering together,
-with an emphasis on practical outcomes, security,
-reliability and maintainability.
+My approach begins with understanding the problem,
+selecting appropriate technologies and developing
+practical, sustainable solutions.
 
-## Engineering Principles
+## Technology and Development Principles
 
-- Business value before technology
-- Security and privacy by design
+- Continuous learning and self-improvement
+- Business needs before technology
+- Research and critical thinking
+- Evidence-driven decisions
+- Security and privacy
 - Data integrity and system reliability
 - Simplicity over unnecessary complexity
-- Evidence-driven engineering
 - Scalable and maintainable architecture
-- Testing and continuous improvement
-- Responsible AI and intelligent automation
+- Testing, validation and continuous improvement
+- Responsible use of artificial intelligence
+- Maximizing value through efficient use of resources
 
 ## Areas of Interest
 
-- Software Architecture
-- Enterprise Software Engineering
+- Software Architecture & System Design
+- Enterprise Software Development
+- End-to-End Digital Transformation
 - Industrial Digitalization
 - Artificial Intelligence & Large Language Models
 - Multi-Agent AI Systems
-- Business Process Automation
-- Data Engineering
+- Intelligent Automation
+- Data Management & Analytics
 - Cybersecurity
 - DevOps & Infrastructure
 - Scalable Digital Products
@@ -162,12 +178,12 @@ reliability and maintainability.
 
 <div align="center">
 
-**Yazılım Mühendisliği · Dijital Dönüşüm · Akıllı Otomasyon**
+**Yazılım Geliştirme · Dijital Dönüşüm · Akıllı Otomasyon**
 
-**Software Engineering · Digital Transformation · Intelligent Automation**
+**Software Development · Digital Transformation · Intelligent Automation**
 
-*Amaçla geliştir, kanıta dayanarak iyileştir.*
+*Öğren, araştır, geliştir, doğrula ve iyileştir.*
 
-*Build with purpose. Improve with evidence.*
+*Learn, research, build, validate and improve.*
 
 </div>
